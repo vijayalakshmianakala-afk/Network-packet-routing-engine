@@ -1,0 +1,33 @@
+========================================
+Network Packet Routing Engine
+========================================
+
+TEST 1
+Destination = 10
+Expected Port = 0
+TEST 1 PASSED
+
+TEST 2
+Destination = 20
+Expected Port = 1
+TEST 2 PASSED
+
+TEST 3
+Destination = 30
+Expected Port = 2
+TEST 3 PASSED
+
+TEST 4
+Destination = 40
+Expected Port = 3
+TEST 4 PASSED
+
+TEST 5
+Destination = 99
+Expected = PACKET DROP
+TEST 5 PASSED
+
+========================================
+ALL TESTS PASSED
+Simulation Completed
+========================================
